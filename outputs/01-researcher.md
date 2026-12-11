@@ -1,0 +1,1 @@
+I'll start by reading the prompt file to understand what's required.<tool_call>Bash<arg_key>command</arg_key><arg_value>ls -la / 2>/dev/null; echo "---"; find / -maxdepth 3 -name "01-researcher.md" -not -path "*/proc/*" -not -path "*/sys/*" 2>/dev/null | head -50</arg_value></tool_call>
