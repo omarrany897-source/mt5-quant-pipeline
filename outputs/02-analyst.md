@@ -1,0 +1,1 @@
+I'll start by reading the prompt file and the researcher's output.<tool_call>read_prompts/02-analyst.md<tool_call>read_outputs/01-researcher.md<tool_call>bash<arg_key>command</arg_key><arg_value>ls -la / 2>/dev/null; echo "---"; ls -la . 2>/dev/null | head -50</arg_value></tool_call>
