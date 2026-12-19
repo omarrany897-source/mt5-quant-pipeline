@@ -1,0 +1,1 @@
+I'll start by reading the prompt and the required files.<tool_call>read<arg_key>prompts/04-mt5-engineer.md</arg_value></tool_call><tool_call>read<arg_key>outputs/03-strategy-designer.md</arg_value></tool_call>
