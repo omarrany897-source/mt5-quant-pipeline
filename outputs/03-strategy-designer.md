@@ -1,0 +1,1 @@
+I'll start by reading the prompt and the analyst output.I'll start by reading the prompt and the analyst output.<tool_call>read_promps/03-strategy-designer.md<tool_call>read_outputs/02-analyst.md<tool_call>read_file:prompts/03-strategy-designer.md</arg_value></tool_call>
