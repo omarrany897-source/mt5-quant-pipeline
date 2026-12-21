@@ -1,0 +1,1 @@
+I'll start by reading the required files to understand the task.<tool_call>read<arg_key>prompts/04-mt5-engineer.md</arg_value></tool_call><tool_call>read_outputs/03-strategy-designer.md</arg_value></tool_call><tool_call>read_strategy_vault.md</arg_value></tool_call><tool_call>read_pipeline_troubleshooting_log.md</arg_value></tool_call>
