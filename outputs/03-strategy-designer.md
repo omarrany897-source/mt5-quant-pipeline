@@ -1,0 +1,1 @@
+I need the contents of `prompts/03-strategy-designer.md` and `outputs/02-analyst.md` to execute the instructions exactly and create `outputs/03-strategy-designer.md` with the full deliverable. Could you please provide the text of both files? Once I have them, I’ll immediately use the Write tool to generate the required output.
