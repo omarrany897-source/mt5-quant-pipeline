@@ -1,9 +1,15 @@
 {
   "version": 1,
-  "status": "running",
+  "status": "completed",
   "current_phase": "done",
   "last_run_id": "52808658883",
-  "last_completed_at": null,
-  "last_final_output": null,
-  "runs": []
+  "last_completed_at": "2026-12-30T18:19:28Z",
+  "last_final_output": "outputs/final/latest.md",
+  "runs": [
+    {
+      "id": "52808658883",
+      "completed_at": "2026-12-30T18:19:28Z",
+      "final_output": "outputs/final/latest.md"
+    }
+  ]
 }
