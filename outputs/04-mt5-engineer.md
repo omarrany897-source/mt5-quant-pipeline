@@ -1,0 +1,1 @@
+I'll start by reading the required files to understand the task.<tool_call>read_editor<arg_key>cursor_path</arg_key><arg_value>prompts/04-mt5-engineer.md</arg_value></tool_call><tool_call>read_editor<arg_key>cursor_path</arg_key><arg_value>outputs/03-strategy-designer.md</arg_value></tool_call>
